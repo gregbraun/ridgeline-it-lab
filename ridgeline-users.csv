@@ -1,0 +1,14 @@
+First,Last,Title,Department,OU,Groups
+Dan,Kowalski,President,Executive,Executive,GG_Executive;GG_Managers
+Linda,Ortega,Controller,Accounting,Accounting,GG_Accounting;GG_Payroll;GG_Managers
+Marcus,Bell,AP/AR Clerk,Accounting,Accounting,GG_Accounting
+Priya,Nair,HR Manager,HR,HR,GG_HR;GG_Managers
+Tom,Brennan,Sales Manager,Sales,Sales,GG_Sales;GG_Managers
+Kelly,Huang,Inside Sales,Sales,Sales,GG_Sales
+Ben,Fischer,CAD Engineer,Engineering,Engineering,GG_Engineering
+Jorge,Ramirez,1st Shift Supervisor,Production,Production,GG_Production;GG_Production_Supervisors
+Carla,Duffy,2nd Shift Supervisor,Production,Production,GG_Production;GG_Production_Supervisors
+Anita,Walsh,Quality Manager,Quality,Quality,GG_Quality;GG_Managers
+Sam,Okafor,Shipping Lead,Warehouse,Warehouse,GG_Warehouse
+Denise,Polk,Receptionist,Front Office,Front Office,GG_FrontOffice
+YourFirstName,YourLastName,IT Administrator,IT,IT,GG_IT

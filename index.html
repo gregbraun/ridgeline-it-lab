@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline IT Lab</title>
+<meta name="description" content="A free, hands-on Windows Server course. Build a fictional manufacturer's network from scratch, one realistic ticket at a time.">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --surface: #ffffff;
+    --ink: #1d2126;
+    --muted: #5b6168;
+    --line: #dcd8cf;
+    --accent: #b8541c;
+    --accent-ink: #ffffff;
+    --code-bg: #ece8df;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181c;
+      --surface: #1e2227;
+      --ink: #e8e6e1;
+      --muted: #a2a7ad;
+      --line: #33383f;
+      --accent: #e0793d;
+      --accent-ink: #15181c;
+      --code-bg: #262b31;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--line); }
+  .bar { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; font-size: 15px; }
+  .brand { font-weight: 700; letter-spacing: .02em; }
+  .brand span { color: var(--accent); }
+  .bar a { color: var(--muted); text-decoration: none; }
+  .hero { padding: 56px 0 40px; }
+  .eyebrow { font: 600 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 14px 0 16px; }
+  .lede { font-size: 19px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 6px;
+    background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none;
+    margin: 0 10px 10px 0;
+  }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 24px; margin: 0 0 18px; }
+  .ticket {
+    background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+    border-radius: 6px; padding: 16px 18px; margin-bottom: 12px;
+  }
+  .ticket .num { font: 600 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); }
+  .ticket h3 { margin: 6px 0 4px; font-size: 18px; }
+  .ticket .from { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+  .ticket p { margin: 0; }
+  .soon { opacity: .7; border-left-color: var(--line); }
+  .soon .num { color: var(--muted); }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  ul.files { list-style: none; padding: 0; margin: 0; }
+  ul.files li { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  ul.files a { color: var(--ink); font-weight: 600; }
+  ul.files span { color: var(--muted); font-size: 15px; }
+  code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; font-size: 15px; }
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">Ridgeline <span>IT Lab</span></div>
+    <a href="#downloads">Downloads</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Free · Hands-on · Windows Server 2025</div>
+    <h1>Learn Windows Server one ticket at a time.</h1>
+    <p class="lede">You're the new IT administrator at Ridgeline Precision Manufacturing, a fictional 62-person machine shop. There's no domain, files live on desktops, and passwords are on sticky notes. Build their network from nothing in your own home lab.</p>
+    <a class="btn" href="Ridgeline-IT-Lab.pdf">Download the lab notebook</a>
+    <a class="btn ghost" href="#who">Is this for me?</a>
+  </div>
+
+  <section>
+    <h2>The tickets</h2>
+    <div class="ticket">
+      <div class="num">TICKET 1</div>
+      <h3>Stand up the domain</h3>
+      <p class="from">From Dan Kowalski, President</p>
+      <p>Enable Hyper-V, install Windows Server 2025, and build Ridgeline's first domain controller with Active Directory and DNS.</p>
+    </div>
+    <div class="ticket">
+      <div class="num">TICKET 2</div>
+      <h3>Organize Ridgeline and create accounts</h3>
+      <p class="from">From Priya Nair, HR</p>
+      <p>Design OUs, create groups, bulk-create users from a CSV, set the password policy, and let supervisors reset passwords safely.</p>
+    </div>
+    <div class="ticket">
+      <div class="num">TICKET 3</div>
+      <h3>A new plant manager, and a temp who's leaving</h3>
+      <p class="from">From Priya Nair, HR</p>
+      <p>Onboard from a template account, offboard the right way, and recover a deleted account from the AD Recycle Bin.</p>
+    </div>
+    <div class="ticket">
+      <div class="num">TICKET 4</div>
+      <h3>Build the file server and lock down payroll</h3>
+      <p class="from">From Linda Ortega, Controller</p>
+      <p>Shares, NTFS permissions, AGDLP groups, access-based enumeration, quotas, file screens, and shadow copies.</p>
+    </div>
+    <div class="ticket soon">
+      <div class="num">COMING NEXT</div>
+      <h3>DHCP, Group Policy, a stolen laptop, backups, a second DC, and break-fix</h3>
+    </div>
+  </section>
+
+  <section>
+    <h2>What every ticket includes</h2>
+    <div class="grid">
+      <div class="card"><h3>Full walkthrough</h3><p>Every step two ways: clicking through the screens, and the PowerShell that does the same thing.</p></div>
+      <div class="card"><h3>The reasoning</h3><p>A "why it matters" note after each part, so the steps make sense instead of being memorized.</p></div>
+      <div class="card"><h3>Lab vs. real world</h3><p>How real companies do it differently, and the other options you'll run into on the job.</p></div>
+      <div class="card"><h3>Troubleshooting</h3><p>The errors you're most likely to hit, what causes them, and how to fix them.</p></div>
+      <div class="card"><h3>Exam practice</h3><p>Original multiple-choice questions in the style of Microsoft's AZ-802 Windows Server exam, with answers.</p></div>
+      <div class="card"><h3>Audio lessons</h3><p>Lesson scripts written to be heard, for the car or the job site. Use your phone's read-aloud feature.</p></div>
+    </div>
+  </section>
+
+  <section id="who">
+    <h2>Who it's for</h2>
+    <p>It assumes CompTIA A+ and Network+ level knowledge: IP addressing, basic DNS, and PC hardware. It explains servers, Active Directory, and permissions from the ground up.</p>
+    <div class="grid">
+      <div class="card"><h3>Newer to IT</h3><p>Review networking basics first, then follow the walkthroughs step by step.</p></div>
+      <div class="card"><h3>Already in IT</h3><p>Skip the walkthroughs. Treat each ticket as a challenge, then compare your approach.</p></div>
+      <div class="card"><h3>Experienced admin</h3><p>You may do things differently, and that's expected. There's usually more than one right way.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you need</h2>
+    <ul>
+      <li>One PC with 6+ processor cores, 32 GB of RAM, an SSD, and Windows 11 Pro (for Hyper-V)</li>
+      <li>The free Windows Server 2025 and Windows 11 Enterprise evaluations from Microsoft's Evaluation Center</li>
+      <li>Optional: a few old laptops and an inexpensive network switch</li>
+    </ul>
+  </section>
+
+  <section id="downloads">
+    <h2>Downloads</h2>
+    <ul class="files">
+      <li><a href="Ridgeline-IT-Lab.pdf">Lab notebook (PDF)</a><span>Company, people, standards, Tickets 1–4</span></li>
+      <li><a href="Ridgeline-Audio-Lesson-1.pdf">Audio lesson 1 (PDF)</a><span>Building the Foundation</span></li>
+      <li><a href="Ridgeline-Audio-Lesson-2.pdf">Audio lesson 2 (PDF)</a><span>Organizing People and Access</span></li>
+      <li><a href="Ridgeline-Audio-Lesson-3.pdf">Audio lesson 3 (PDF)</a><span>File Servers and Permissions</span></li>
+      <li><a href="ridgeline-users.csv">User list (CSV)</a><span>For Ticket 2</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Written with AI assistance (Claude, by Anthropic) and tested ticket by ticket in a real home lab. Found a step that doesn't work? Open an issue on the GitHub repo.</p>
+    <p>Ridgeline Precision Manufacturing and its employees are fictional. This course isn't affiliated with or endorsed by Microsoft; product names belong to their owners. Practice questions are original, not real exam questions.</p>
+    <p>Shared under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>: share and adapt with credit, but not for sale.</p>
+  </div>
+</footer>
+</body>
+</html>
