@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "ticket": 3,
+  "title": "A new plant manager, and a temp who's leaving",
+  "source": "Ridgeline-IT-Lab.pdf, Ticket 3 exam practice (page 28)",
+  "updated": "2026-11-28",
+  "questions": [
+    {
+      "id": "t03-q01",
+      "type": "single",
+      "prompt": "A contractor must lose access automatically after 90 days, even if nobody remembers. What do you configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Logon Hours"
+        },
+        {
+          "id": "b",
+          "text": "An account expiration date"
+        },
+        {
+          "id": "c",
+          "text": "A Fine-Grained Password Policy"
+        },
+        {
+          "id": "d",
+          "text": "A disabled template"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "An account expiration date blocks sign-in automatically on that date, with no one needing to remember.",
+      "tags": [
+        "user-lifecycle"
+      ]
+    },
+    {
+      "id": "t03-q02",
+      "type": "single",
+      "prompt": "You copy a user account in ADUC. Which of these is NOT copied to the new account?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Group memberships"
+        },
+        {
+          "id": "b",
+          "text": "Department"
+        },
+        {
+          "id": "c",
+          "text": "Job title"
+        },
+        {
+          "id": "d",
+          "text": "Company"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "Copying in ADUC carries over shared settings like group memberships, department, and company, but not personal fields like job title.",
+      "tags": [
+        "templates"
+      ]
+    },
+    {
+      "id": "t03-q03",
+      "type": "single",
+      "prompt": "You need a list of user accounts that haven't signed in for 90 days. Which cmdlet?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Get-ADUser -Disabled"
+        },
+        {
+          "id": "b",
+          "text": "Search-ADAccount -AccountInactive"
+        },
+        {
+          "id": "c",
+          "text": "Get-ADComputer -Stale"
+        },
+        {
+          "id": "d",
+          "text": "Get-EventLog"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Search-ADAccount -AccountInactive with a time span finds accounts that haven't signed in within that period.",
+      "tags": [
+        "powershell",
+        "auditing"
+      ]
+    },
+    {
+      "id": "t03-q04",
+      "type": "single",
+      "prompt": "An employee is being let go. Their files and mailbox must be kept for 60 days, but they must lose access immediately. What do you do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Delete the account"
+        },
+        {
+          "id": "b",
+          "text": "Disable the account"
+        },
+        {
+          "id": "c",
+          "text": "Reset the password only"
+        },
+        {
+          "id": "d",
+          "text": "Remove them from Domain Users"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Disabling blocks access but keeps everything, and deletion waits for the retention period.",
+      "tags": [
+        "offboarding"
+      ]
+    },
+    {
+      "id": "t03-q05",
+      "type": "single",
+      "prompt": "Second-shift workers should only be able to sign in between 2 p.m. and midnight. What do you configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Logon Hours"
+        },
+        {
+          "id": "b",
+          "text": "Account expiration"
+        },
+        {
+          "id": "c",
+          "text": "Log On To"
+        },
+        {
+          "id": "d",
+          "text": "Lockout policy"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "explanation": "Logon Hours limits when an account can sign in. Log On To limits which computers it can use.",
+      "tags": [
+        "user-lifecycle"
+      ]
+    },
+    {
+      "id": "t03-q06",
+      "type": "single",
+      "prompt": "Can the AD Recycle Bin be turned off after it's enabled?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Yes, in AD Administrative Center"
+        },
+        {
+          "id": "b",
+          "text": "Yes, with Disable-ADOptionalFeature"
+        },
+        {
+          "id": "c",
+          "text": "No"
+        },
+        {
+          "id": "d",
+          "text": "Only by restoring a DC from backup"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "Enabling the Recycle Bin is permanent for the forest; it can't be turned off.",
+      "tags": [
+        "recycle-bin"
+      ]
+    }
+  ]
+}

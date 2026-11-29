@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "ticket": 2,
+  "title": "Organize Ridgeline and create accounts",
+  "source": "Ridgeline-IT-Lab.pdf, Ticket 2 exam practice (page 22)",
+  "updated": "2026-11-28",
+  "questions": [
+    {
+      "id": "t02-q01",
+      "type": "single",
+      "prompt": "Production supervisors must reset passwords for users in the Production OU only, following least privilege. What do you do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Add them to Account Operators"
+        },
+        {
+          "id": "b",
+          "text": "Add them to Domain Admins"
+        },
+        {
+          "id": "c",
+          "text": "Use Delegate Control on the Production OU"
+        },
+        {
+          "id": "d",
+          "text": "Grant Full Control on the domain"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "Delegating the reset-password task on just the Production OU gives exactly the rights needed. Account Operators can change almost every account in the domain.",
+      "tags": [
+        "delegation",
+        "least-privilege"
+      ]
+    },
+    {
+      "id": "t02-q02",
+      "type": "single",
+      "prompt": "Admin accounts need a 20-character minimum password, while everyone else needs 14. What do you configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Edit the Default Domain Policy"
+        },
+        {
+          "id": "b",
+          "text": "A GPO with a password policy linked to the Admin Accounts OU"
+        },
+        {
+          "id": "c",
+          "text": "A Fine-Grained Password Policy applied to a group of admins"
+        },
+        {
+          "id": "d",
+          "text": "Local security policy on each DC"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "A password policy in a GPO linked to an OU doesn't affect domain accounts, only local accounts on the computers in that OU. Fine-Grained Password Policies target users or groups.",
+      "tags": [
+        "password-policy"
+      ]
+    },
+    {
+      "id": "t02-q03",
+      "type": "single",
+      "prompt": "The AD Recycle Bin is enabled, and a user was deleted by mistake. Which cmdlets restore the account with its group memberships?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Get-ADObject with -IncludeDeletedObjects, piped to Restore-ADObject"
+        },
+        {
+          "id": "b",
+          "text": "New-ADUser"
+        },
+        {
+          "id": "c",
+          "text": "Undo-ADObject"
+        },
+        {
+          "id": "d",
+          "text": "Get-ADUser piped to Enable-ADAccount"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "explanation": "With the Recycle Bin on, deleted objects keep their attributes. Get-ADObject -IncludeDeletedObjects finds the account and Restore-ADObject brings it back intact.",
+      "tags": [
+        "recycle-bin",
+        "powershell"
+      ]
+    },
+    {
+      "id": "t02-q04",
+      "type": "single",
+      "prompt": "A group must contain users from several domains in the same forest, and be used for access in any of those domains. Which scope?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Domain local"
+        },
+        {
+          "id": "b",
+          "text": "Global"
+        },
+        {
+          "id": "c",
+          "text": "Universal"
+        },
+        {
+          "id": "d",
+          "text": "Distribution"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "Universal groups can hold members from any domain in the forest and be used for access anywhere in the forest.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "t02-q05",
+      "type": "single",
+      "prompt": "You need a GPO to apply to all new user accounts automatically, but new accounts land in the default Users container. What should you do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Link the GPO to the Users container"
+        },
+        {
+          "id": "b",
+          "text": "Use the redirusr command to make an OU the default location for new users"
+        },
+        {
+          "id": "c",
+          "text": "Link the GPO to the domain"
+        },
+        {
+          "id": "d",
+          "text": "Use a WMI filter"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "You can't link a GPO to a container. redirusr changes where new accounts land (redircmp does the same for computers).",
+      "tags": [
+        "group-policy"
+      ]
+    },
+    {
+      "id": "t02-q06",
+      "type": "single",
+      "prompt": "Which pair of cmdlets is commonly used to create many users from a spreadsheet?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Get-Content and Set-ADUser"
+        },
+        {
+          "id": "b",
+          "text": "Import-Csv and New-ADUser"
+        },
+        {
+          "id": "c",
+          "text": "Export-Csv and Add-ADGroupMember"
+        },
+        {
+          "id": "d",
+          "text": "ConvertFrom-Json and New-ADObject"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Import-Csv reads each row as an object, and New-ADUser creates an account from each one.",
+      "tags": [
+        "powershell",
+        "bulk-users"
+      ]
+    }
+  ]
+}

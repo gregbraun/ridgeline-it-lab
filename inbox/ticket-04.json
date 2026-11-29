@@ -1,0 +1,282 @@
+{
+  "format": 1,
+  "ticket": 4,
+  "title": "Build the file server and lock down payroll",
+  "source": "Ridgeline-IT-Lab.pdf, Ticket 4 exam practice (page 38)",
+  "updated": "2026-11-28",
+  "questions": [
+    {
+      "id": "t04-q01",
+      "type": "single",
+      "prompt": "A share gives Marcus Read, and NTFS gives him Modify. What can he do when he opens the share over the network?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Modify"
+        },
+        {
+          "id": "b",
+          "text": "Read"
+        },
+        {
+          "id": "c",
+          "text": "Full Control"
+        },
+        {
+          "id": "d",
+          "text": "Nothing"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Over the network, the most restrictive of the share and NTFS permissions wins.",
+      "tags": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "t04-q02",
+      "type": "single",
+      "prompt": "Users can see folder names they don't have permission to open. You want those folders hidden. What do you enable?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hidden shares"
+        },
+        {
+          "id": "b",
+          "text": "Access-based enumeration"
+        },
+        {
+          "id": "c",
+          "text": "BranchCache"
+        },
+        {
+          "id": "d",
+          "text": "SMB encryption"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Access-based enumeration hides files and folders a user has no permission to open.",
+      "tags": [
+        "shares"
+      ]
+    },
+    {
+      "id": "t04-q03",
+      "type": "single",
+      "prompt": "Traffic to the Finance share must be encrypted, but other shares don't need it. What do you run?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Set-SmbServerConfiguration -EncryptData $true"
+        },
+        {
+          "id": "b",
+          "text": "Set-SmbShare -Name Finance -EncryptData $true"
+        },
+        {
+          "id": "c",
+          "text": "Enable BitLocker on the data drive"
+        },
+        {
+          "id": "d",
+          "text": "Turn on SMB signing"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Encryption can be set per share with Set-SmbShare. The server-wide setting would encrypt every share.",
+      "tags": [
+        "smb",
+        "powershell"
+      ]
+    },
+    {
+      "id": "t04-q04",
+      "type": "single",
+      "prompt": "You need to stop users from saving music and video files on department shares. What do you configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An FSRM quota"
+        },
+        {
+          "id": "b",
+          "text": "An FSRM file screen"
+        },
+        {
+          "id": "c",
+          "text": "NTFS Deny permissions"
+        },
+        {
+          "id": "d",
+          "text": "Access-based enumeration"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "An FSRM file screen blocks file types by group, such as audio and video files. Quotas limit space, not file types.",
+      "tags": [
+        "fsrm"
+      ]
+    },
+    {
+      "id": "t04-q05",
+      "type": "single",
+      "prompt": "Users want to recover yesterday's version of files they overwrote, without calling IT. What do you configure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Windows Server Backup"
+        },
+        {
+          "id": "b",
+          "text": "Shadow Copies of Shared Folders"
+        },
+        {
+          "id": "c",
+          "text": "DFS Replication"
+        },
+        {
+          "id": "d",
+          "text": "Storage Spaces"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Shadow Copies of Shared Folders lets users open Previous Versions and restore files themselves.",
+      "tags": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "t04-q06",
+      "type": "single",
+      "prompt": "The file server will be replaced next year, and you don't want user paths to change. What do you deploy now?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "DFS Namespaces"
+        },
+        {
+          "id": "b",
+          "text": "A second share name"
+        },
+        {
+          "id": "c",
+          "text": "Work Folders"
+        },
+        {
+          "id": "d",
+          "text": "A hidden share"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "explanation": "DFS Namespaces gives users one path that can point to any server, so you can swap servers without changing paths.",
+      "tags": [
+        "dfs"
+      ]
+    },
+    {
+      "id": "t04-q07",
+      "type": "single",
+      "prompt": "A file is moved from D:\\Shares\\Accounting\\Payroll to D:\\Shares\\Accounting, on the same volume. What usually happens to its permissions?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It takes the destination's permissions"
+        },
+        {
+          "id": "b",
+          "text": "It keeps its original permissions"
+        },
+        {
+          "id": "c",
+          "text": "It gets Everyone Read"
+        },
+        {
+          "id": "d",
+          "text": "It becomes owned by SYSTEM"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "A copy takes the destination's permissions, while a move within the same volume keeps the original ones.",
+      "tags": [
+        "permissions"
+      ]
+    },
+    {
+      "id": "t04-q08",
+      "type": "single",
+      "prompt": "Following A G D L P, which kind of group should be given NTFS permissions on a folder?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Global"
+        },
+        {
+          "id": "b",
+          "text": "Universal"
+        },
+        {
+          "id": "c",
+          "text": "Domain local"
+        },
+        {
+          "id": "d",
+          "text": "Distribution"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "In AGDLP, accounts go in global groups, global groups go in domain local groups, and permissions go on the domain local group.",
+      "tags": [
+        "groups",
+        "permissions"
+      ]
+    },
+    {
+      "id": "t04-q09",
+      "type": "single",
+      "prompt": "A branch office needs fast local access to files from a central server, with older files kept in Azure. What fits best?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "DFS Replication"
+        },
+        {
+          "id": "b",
+          "text": "Azure File Sync with cloud tiering"
+        },
+        {
+          "id": "c",
+          "text": "BranchCache"
+        },
+        {
+          "id": "d",
+          "text": "Storage Replica"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Azure File Sync caches files on a local server, and cloud tiering keeps rarely used files in Azure.",
+      "tags": [
+        "hybrid",
+        "azure"
+      ]
+    }
+  ]
+}

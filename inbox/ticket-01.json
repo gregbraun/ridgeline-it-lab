@@ -1,0 +1,193 @@
+{
+  "format": 1,
+  "ticket": 1,
+  "title": "Stand up the domain",
+  "source": "Ridgeline-IT-Lab.pdf, Ticket 1 exam practice (page 14)",
+  "updated": "2026-11-28",
+  "questions": [
+    {
+      "id": "t01-q01",
+      "type": "single",
+      "prompt": "You're deploying the first domain controller in a brand-new forest. Which PowerShell cmdlet do you use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Install-ADDSDomain"
+        },
+        {
+          "id": "b",
+          "text": "Install-ADDSForest"
+        },
+        {
+          "id": "c",
+          "text": "Install-ADDSDomainController"
+        },
+        {
+          "id": "d",
+          "text": "Add-ADDSReadOnlyDomainControllerAccount"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "Install-ADDSForest creates a new forest and its first DC. Install-ADDSDomain adds a domain to an existing forest, and Install-ADDSDomainController adds a DC to an existing domain.",
+      "tags": [
+        "active-directory",
+        "powershell"
+      ]
+    },
+    {
+      "id": "t01-q02",
+      "type": "single",
+      "prompt": "A small branch office has no locked server room, but users there need to sign in even if the link to headquarters goes down. What should you deploy?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A writable DC"
+        },
+        {
+          "id": "b",
+          "text": "A read-only domain controller"
+        },
+        {
+          "id": "c",
+          "text": "A DNS secondary zone only"
+        },
+        {
+          "id": "d",
+          "text": "A file server"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "explanation": "An RODC holds a read-only copy of AD and caches only the passwords you allow, so a stolen server exposes far less.",
+      "tags": [
+        "active-directory",
+        "rodc"
+      ]
+    },
+    {
+      "id": "t01-q03",
+      "type": "single",
+      "prompt": "Users across the domain report Kerberos errors, and their clocks are drifting. Which FSMO role holder is the domain's authoritative time source?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "RID Master"
+        },
+        {
+          "id": "b",
+          "text": "Schema Master"
+        },
+        {
+          "id": "c",
+          "text": "PDC Emulator"
+        },
+        {
+          "id": "d",
+          "text": "Infrastructure Master"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "The PDC Emulator is the domain's master clock; every other machine syncs time through the domain hierarchy back to it.",
+      "tags": [
+        "fsmo",
+        "time"
+      ]
+    },
+    {
+      "id": "t01-q04",
+      "type": "single",
+      "prompt": "You need to boot a DC into a special mode to restore the AD database. Which password do you need?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Domain Admin"
+        },
+        {
+          "id": "b",
+          "text": "Enterprise Admin"
+        },
+        {
+          "id": "c",
+          "text": "DSRM"
+        },
+        {
+          "id": "d",
+          "text": "Local user"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "The Directory Services Restore Mode (DSRM) password is set when you promote the DC and is used to sign in when AD itself is offline.",
+      "tags": [
+        "active-directory",
+        "recovery"
+      ]
+    },
+    {
+      "id": "t01-q05",
+      "type": "single",
+      "prompt": "You installed Windows Server 2025 as Server Core, and now want the desktop. What do you do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Run Install-WindowsFeature Server-Gui-Shell"
+        },
+        {
+          "id": "b",
+          "text": "Change it in Server Manager"
+        },
+        {
+          "id": "c",
+          "text": "Reinstall with Desktop Experience"
+        },
+        {
+          "id": "d",
+          "text": "Upgrade to Datacenter"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "explanation": "Since Server 2016 you can't convert between Server Core and Desktop Experience; you have to reinstall.",
+      "tags": [
+        "installation"
+      ]
+    },
+    {
+      "id": "t01-q06",
+      "type": "single",
+      "prompt": "Which DNS zone type is stored in Active Directory and replicates automatically to other DCs?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Primary"
+        },
+        {
+          "id": "b",
+          "text": "Secondary"
+        },
+        {
+          "id": "c",
+          "text": "Stub"
+        },
+        {
+          "id": "d",
+          "text": "Active Directory–integrated"
+        }
+      ],
+      "answer": [
+        "d"
+      ],
+      "explanation": "An Active Directory–integrated zone lives inside AD and replicates with it. Primary and secondary zones are stored as files.",
+      "tags": [
+        "dns"
+      ]
+    }
+  ]
+}
