@@ -4,7 +4,7 @@ A free, hands-on Windows Server course built around a fictional company.
 
 You play the new IT administrator at **Ridgeline Precision Manufacturing**, a 62-person machine shop in Aurora, Illinois. You build its network from nothing in your own home lab, one realistic help-desk ticket at a time.
 
-**Website:** https://USERNAME.github.io/ridgeline-it-lab/
+**Website:** https://gregbraun.github.io/ridgeline-it-lab/
 
 ## What's inside
 
