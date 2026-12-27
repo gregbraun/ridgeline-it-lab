@@ -80,6 +80,7 @@
   code { background: var(--code-bg); padding: 1px 6px; border-radius: 4px; font-size: 15px; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
   footer a { color: var(--muted); }
+  audio {width: 100%; margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -87,7 +88,7 @@
   <div class="wrap bar">
     <div class="brand">Ridgeline <span>IT Lab</span></div>
     <div><a href="#audio">Audio</a>&nbsp; 
-    <a href="#downloads">Downloads</a>
+    <a href="#downloads">Downloads</a> </div>
   </div>
 </header>
 
@@ -146,7 +147,7 @@
       <div class="card"><h3>Lab vs. real world</h3><p>How real companies do it differently, and the other options you'll run into on the job.</p></div>
       <div class="card"><h3>Troubleshooting</h3><p>The errors you're most likely to hit, what causes them, and how to fix them.</p></div>
       <div class="card"><h3>Exam practice</h3><p>Original multiple-choice questions in the style of Microsoft's AZ-802 Windows Server exam, with answers.</p></div>
-      <div class="card"><h3>Audio lessons</h3><p>Lesson scripts written to be heard, for the car or the job site. Use your phone's read-aloud feature.</p></div>
+      <div class="card"><h3>Audio lessons</h3><p>Lesson scripts written to be heard, for the car or the job site. Press play in the Audio section, or download the scripts.</p></div>
     </div>
   </section>
 
@@ -172,7 +173,7 @@
   <section id = "audio">
     <h2>Audio</h2>
     <p>Listen anywhere; nothing to download. </p>
-    <div class="grid">
+    <div class="grid" style="grid-template-columns: 1fr">
       <div class="card"><h3>Lesson 1: Building the Foundation (domains, Active Directory, DNS, Hyper-V)</h3>
         <audio controls preload="none" src="audio/Ridgeline-Audio-Lesson-1.mp3"></audio></div>
 
@@ -188,7 +189,7 @@
     <h2>Downloads</h2>
     <ul class="files">
       <li><a href="ticket-01.pdf">Ticket 1 (PDF)</a><span>Stand up the domain</span></li>
-      <li><a href="ticket-02.pdf">Ticket 2 (PDF)</a><span>Organize Ridgeline and create accounts</span></a>
+      <li><a href="ticket-02.pdf">Ticket 2 (PDF)</a><span>Organize Ridgeline and create accounts</span></li>
       <li><a href="Ridgeline-IT-Lab.pdf">Lab notebook (PDF)</a><span>older version (Tickets 1 to 4, earlier style)</span></li>
       <li><a href="Ridgeline-Audio-Lesson-1.pdf">Audio lesson 1 (PDF)</a><span>Building the Foundation</span></li>
       <li><a href="Ridgeline-Audio-Lesson-2.pdf">Audio lesson 2 (PDF)</a><span>Organizing People and Access</span></li>
